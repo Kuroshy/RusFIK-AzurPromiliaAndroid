@@ -19,14 +19,6 @@
 
 Источник переводов и шрифтов: https://github.com/KiboTL/text (релиз v1.0-3219598).
 
-## Иконки приложений
-
-Иконка — размытый арт игры с крупными буквами языка (без рамок и надписей):
-
-| RU | EN |
-|---|---|
-| ![RU](docs/icon_ru.png) | ![EN](docs/icon_en.png) |
-
 ---
 
 # English
@@ -51,11 +43,3 @@ The app checks the latest release of this repository, downloads its own patch (`
 Requirements: game resources 36345832 (client 1.0.0.13), Shizuku.
 
 Translations and fonts source: https://github.com/KiboTL/text (release v1.0-3219598).
-
-## App icons
-
-Each icon is the blurred game artwork with large language letters (no frames or extra text):
-
-| RU | EN |
-|---|---|
-| ![RU](docs/icon_ru.png) | ![EN](docs/icon_en.png) |
