@@ -1,0 +1,26 @@
+name: Update Android patches from KiboTL
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-kibotl-patches
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: [self-hosted, Windows]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check KiboTL releases and publish Android patches
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AZUR_PATCH_BASE: C:\AzurPromiliaPatchBase
+        run: |
+          & "C:\Users\tyoma\AppData\Local\Python\pythoncore-3.15-64\python.exe" tools/ci/update_patches.py
