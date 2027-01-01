@@ -18,9 +18,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Check KiboTL releases and publish Android patches
-        shell: powershell
+        shell: cmd
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           AZUR_PATCH_BASE: C:\AzurPromiliaPatchBase
-        run: |
-          & "C:\Users\tyoma\AppData\Local\Python\pythoncore-3.15-64\python.exe" tools/ci/update_patches.py
+        run: '"C:\Users\tyoma\AppData\Local\Python\pythoncore-3.15-64\python.exe" tools\ci\update_patches.py'
